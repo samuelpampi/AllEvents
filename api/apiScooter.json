@@ -1,0 +1,58 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "img": "foto01.jpg",
+      "marca": "Xiaomi",
+      "modelo": "Mi Electric Scooter 3",
+      "descripcion": "El Mi Electric Scooter 3 combina elegancia y funcionalidad. Ligero, potente y con frenado regenerativo, ideal para recorridos urbanos con un diseño minimalista.",
+      "precio": 449,
+      "destacado": 3
+    },
+    {
+      "id": 2,
+      "img": "foto02.jpg",
+      "marca": "Ninebot by Segway",
+      "modelo": "KickScooter MAX G30",
+      "descripcion": "Con una autonomía de hasta 65 km y neumáticos de 10”, el MAX G30 es el rey del desplazamiento diario. Potente, cómodo y confiable para largas distancias.",
+      "precio": 799,
+      "destacado": 1
+    },
+    {
+      "id": 3,
+      "img": "foto03.jpg",
+      "marca": "Smartgyro",
+      "modelo": "Xtreme Bison",
+      "descripcion": "Diseñado para aventuras off-road, el Bison cuenta con doble suspensión, batería de gran capacidad y luces LED delanteras y traseras para máxima seguridad.",
+      "precio": 1099,
+      "destacado": 2
+    },
+    {
+      "id": 4,
+      "img": "foto04.jpg",
+      "marca": "Cecotec",
+      "modelo": "Bongo Serie A Advance Connected",
+      "descripcion": "Con conectividad móvil y batería extraíble, este modelo te da control total desde tu smartphone. Ideal para quienes buscan una solución práctica e inteligente.",
+      "precio": 629,
+      "destacado": 2
+    },
+    {
+      "id": 5,
+      "img": "foto05.jpg",
+      "marca": "NIU",
+      "modelo": "KQi3 Pro",
+      "descripcion": "Un diseño moderno con doble freno de disco, gran autonomía y app integrada. El NIU KQi3 Pro es una apuesta segura para quienes buscan tecnología y estilo.",
+      "precio": 799,
+      "destacado": 1
+    },
+    {
+      "id": 6,
+      "img": "foto06.jpg",
+      "marca": "Revoe",
+      "modelo": "Tech Urban",
+      "descripcion": "Un patinete sencillo y funcional con una gran relación calidad-precio. Perfecto para quienes se inician en la movilidad eléctrica sin complicaciones.",
+      "precio": 299,
+      "destacado": 1
+    }
+  ]
+}
